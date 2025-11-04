@@ -1,7 +1,46 @@
 from flask import Flask,jsonify,request 
 from Asistentes import AsistentesEvento
 from flask_cors import CORS
+import pandas as pd
+import matplotlib.pyplot as plt
 
+def menu():
+    while(True):
+     print("----------------------------------------------")
+     print("SISTEMA DE ANALISIS DE REGISTRO CERTIFICADOS")
+     print("----------------------------------------------")
+     print(".................MENU.........................")
+     print("1. Mostar base de datos")
+     print("2. Eliminar registros con valores faltantes")
+     print("3. Eliminar registros repetidos")
+     print("4. Rellenar datos faltante")
+     print("5. Normalizar campos de texto")
+     print("6. Validar formato de correos electronicos")
+     print("7. Generar identificador unico por usuario")
+     print("8. Verificar requisito de asistencias")
+     print("9. Clasificación por tipo de participante")
+     print("10. Viualizar reporte grafico")
+     print("11. Visualiación de certificado")
+     print("12. Descarga de certificado")
+     print("13. Salir")
+     opcion = input("Ingrese la opcion: ")
+     if opcion == "1":
+        print("-------------BASE DE DATOS------------------")
+        #Acá deben visualizarse los datos que se tienen 
+     elif opcion =="2": 
+        print("Se eliminaran los registros con valores flatabntes")
+        #En este apartado se debe tomar la base y eliminar todos los registristos 
+        #que contengan datos en blanco 
+     elif opcion =="3":
+        print("Eliminando valores repetidos")
+     elif opcion =="4":
+        print("validando correos electronicos")
+     elif opcion =="5":
+        print("Saliendo del menu")
+        break
+     else:
+        print("Elija una opcion valida")
+menu()
 app = Flask(__name__)
 CORS(app)
 listaAsistentes = []
